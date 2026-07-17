@@ -1,0 +1,6 @@
+{
+  "name": "Alya Law Firm",
+  "description": "Website profil perusahaan dan dashboard manajemen untuk Alya Law Firm, dengan integrasi database, manajemen kasus/proyek, dan upload gambar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
